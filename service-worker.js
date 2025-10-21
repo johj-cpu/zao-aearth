@@ -1,0 +1,1 @@
+self.addEventListener('install',(e)=>{e.waitUntil(caches.open('zoaia-festive-v1').then(c=>c.addAll(['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./assets/orange-money.png','./assets/wave.png','./assets/cards.png'])));});self.addEventListener('fetch',(e)=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));});

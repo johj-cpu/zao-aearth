@@ -1,0 +1,1 @@
+Deploy on GitHub Pages: upload all files at repo root, Settings->Pages: Deploy from a branch / main / root. iPhone: Safari -> Share -> Add to Home Screen.
